@@ -1,0 +1,38 @@
+# Built output
+build/
+**/build/
+app/build/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# Gradle
+.gradle/
+!gradle/wrapper/gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.properties
+
+# Local configuration
+local.properties
+keystore.properties
+
+# Signing keys
+*.jks
+*.keystore
+
+# Android Studio and IntelliJ
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Kotlin
+.kotlin/
+
+# Logs and temporary files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
