@@ -2,6 +2,12 @@
 
 All notable changes to this project are documented in this file. The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Fixed
+
+- Fixed the compile errors in the call screen (a wrong icon name and a broken string) and in the settings screen (text blocks with line breaks inside string literals).
+
 ## [3.0.0]
 
 First release of Fake Call, a Material 3 fake incoming-call app styled after the Google Phone dialer.
@@ -24,5 +30,4 @@ First release of Fake Call, a Material 3 fake incoming-call app styled after the
 
 - The "REC" label during a call is visual only. No audio is recorded.
 - The blocked-number list is saved but does not block any calls.
-- The source does not compile yet (unresolved icon reference and invalid string literals in two UI files).
 - Not yet tested on a physical device.

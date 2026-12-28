@@ -95,7 +95,7 @@ There is no internet permission.
 
 ## Build and run
 
-> **Current status:** the source in this repository does not compile yet. The build reports 18 errors in three files: `ui/FakeCallActivity.kt` (an unresolved `AddCall` icon reference and an invalid string on one line) and `ui/screens/SettingsScreen.kt` (two text blocks with line breaks inside a string literal). See [Limitations](#limitations). The steps below are the intended build steps once those errors are fixed.
+> **Status:** the compile errors in `ui/FakeCallActivity.kt` (a wrong icon name and a broken string) and `ui/screens/SettingsScreen.kt` (two text blocks with line breaks inside string literals) are fixed. The steps below are the build steps.
 
 Requirements: Android Studio (or the Android SDK), JDK 17, and an Android 8.0 (API 26) or newer device or emulator.
 
@@ -117,12 +117,11 @@ The project has a GitHub Actions workflow, `.github/workflows/build-apk.yml`, th
 
 ## Download
 
-No APK is published yet, because the current source does not compile (see [Build and run](#build-and-run)). A debug APK will be added here once the build passes.
+Debug APK for v3.0.0: [download the debug APK](https://drive.google.com/file/d/1YNe2T-KEwSEFxooUp3Y3ByK5KEgJr4sg/view?usp=drivesdk). Open it on an Android 8.0 (API 26) or newer phone and allow installs from this source when asked. This is a debug build, meant for testing.
 
 ## Limitations
 
-- The source does not compile yet. The build fails on a missing `AddCall` icon reference, an invalid string in `ui/FakeCallActivity.kt`, and string literals with line breaks in `ui/screens/SettingsScreen.kt`.
-- Not yet tested on a physical device. The project has no automated tests yet.
+- Not yet tested on many devices. The project has no automated tests yet.
 - Call recording is a visual "REC" label only. No audio is recorded.
 - The blocked-number list is saved, but it does not block anything because the app only makes fake calls.
 - Fake calls are not part of the phone system, so they never appear in the real call log.

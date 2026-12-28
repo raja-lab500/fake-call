@@ -40,7 +40,7 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.VolumeUp
-import androidx.compose.material.icons.filled.AddCall
+import androidx.compose.material.icons.filled.AddIcCall
 import androidx.compose.material.icons.filled.Bluetooth
 import androidx.compose.material.icons.filled.Call
 import androidx.compose.material.icons.filled.CallEnd
@@ -243,7 +243,7 @@ class FakeCallActivity : ComponentActivity(), SensorEventListener {
                     onSpeakerToggle = { speakerOn -> audioManager.configureCallAudio(speakerOn) },
                     onHoldToggle = { onHold -> audioManager.pauseVoice(onHold) },
                     onQuickReplyDecline = { msg ->
-                        Toast.makeText(this, "Sent: "$msg"", Toast.LENGTH_SHORT).show()
+                        Toast.makeText(this, "Sent: \"$msg\"", Toast.LENGTH_SHORT).show()
                         finishAndLog(answered = false)
                     },
                     onTick = { seconds -> elapsedSeconds = seconds },
@@ -639,7 +639,7 @@ private fun GoogleDialerExpressiveCallScreen(
                         onClick = { isBluetooth = !isBluetooth }
                     )
                     ExpressiveInCallTile(
-                        icon = Icons.Default.AddCall,
+                        icon = Icons.Default.AddIcCall,
                         label = "Add call",
                         active = false,
                         onClick = { showMoreDialog = false }

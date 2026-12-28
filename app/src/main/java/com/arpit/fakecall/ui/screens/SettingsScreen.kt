@@ -302,10 +302,8 @@ fun GooglePhoneSettingsScreen(
                         fontWeight = FontWeight.SemiBold
                     )
                     Text(
-                        text = "• Dial *05#, *15#, *30#, or *60# on Keypad to arm a delayed fake call.
-" +
-                            "• Long-press the green Call button to schedule from any number.
-" +
+                        text = "• Dial *05#, *15#, *30#, or *60# on Keypad to arm a delayed fake call.\n" +
+                            "• Long-press the green Call button to schedule from any number.\n" +
                             "• Use the Quick Call tile in your Android Quick Settings shade.",
                         color = palette.textSecondary,
                         fontSize = 12.sp,
