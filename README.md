@@ -117,7 +117,7 @@ The project has a GitHub Actions workflow, `.github/workflows/build-apk.yml`, th
 
 ## Download
 
-Download the latest debug APK: [apk/fakecall-v3.0.0-debug.apk](https://github.com/raja-lab500/fake-call/raw/main/apk/fakecall-v3.0.0-debug.apk). It is a debug build, so to sideload it, allow installs from unknown sources on your phone when Android asks.
+Download the latest debug APK: [apk/fake-call-v3.0.0-debug.apk](https://github.com/raja-lab500/fake-call/raw/main/apk/fake-call-v3.0.0-debug.apk). It is a debug build, so to sideload it, allow installs from unknown sources on your phone when Android asks.
 
 Debug APK for v3.0.0: [download the debug APK](https://drive.google.com/file/d/1YNe2T-KEwSEFxooUp3Y3ByK5KEgJr4sg/view?usp=drivesdk). Open it on an Android 8.0 (API 26) or newer phone and allow installs from this source when asked. This is a debug build, meant for testing.
 
